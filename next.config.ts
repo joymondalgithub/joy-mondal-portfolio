@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'iamjoymondal.netlify.app',
+        hostname: 'iamjoymondal.me',
         pathname: '/**',
       },
       {

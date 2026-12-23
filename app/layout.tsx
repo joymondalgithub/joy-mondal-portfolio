@@ -18,7 +18,7 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://iamjoymondal.netlify.app'),
+  metadataBase: new URL('https://iamjoymondal.me'),
   title: 'Joy Mondal | Digital Marketing & Web Design Specialist',
   description:
     'Joy Mondal helps businesses across every industry and country worldwide grow with digital marketing, web design, SEO, AEO, GEO, paid advertising, and policy-compliant reputation management.',
@@ -37,26 +37,26 @@ export const metadata: Metadata = {
     'Conversion Rate Optimization CRO',
     'Global Digital Marketing Consultant',
   ],
-  authors: [{ name: 'Joy Mondal', url: 'https://iamjoymondal.netlify.app' }],
+  authors: [{ name: 'Joy Mondal', url: 'https://iamjoymondal.me' }],
   creator: 'Joy Mondal',
   publisher: 'Joy Mondal',
   alternates: {
-    canonical: 'https://iamjoymondal.netlify.app',
+    canonical: 'https://iamjoymondal.me',
   },
   icons: {
-    icon: 'https://iamjoymondal.netlify.app/joy-mondal.webp',
-    apple: 'https://iamjoymondal.netlify.app/joy-mondal.webp',
+    icon: 'https://iamjoymondal.me/joy-mondal.webp',
+    apple: 'https://iamjoymondal.me/joy-mondal.webp',
   },
   openGraph: {
     title: 'Joy Mondal | Digital Marketing & Web Design Specialist',
     description:
       'Joy Mondal helps businesses across every industry and country worldwide grow with digital marketing, web design, SEO, AEO, GEO, paid advertising, and policy-compliant reputation management.',
-    url: 'https://iamjoymondal.netlify.app',
+    url: 'https://iamjoymondal.me',
     siteName: 'Joy Mondal GROWTH',
     type: 'website',
     images: [
       {
-        url: 'https://iamjoymondal.netlify.app/joy-mondal.webp',
+        url: 'https://iamjoymondal.me/joy-mondal.webp',
         width: 1200,
         height: 1500,
         alt: 'Joy Mondal GROWTH',
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: 'Joy Mondal | Digital Marketing & Web Design Specialist',
     description:
       'Joy Mondal helps businesses across every industry and country worldwide grow with digital marketing, web design, SEO, AEO, GEO, paid advertising, and policy-compliant reputation management.',
-    images: ['https://iamjoymondal.netlify.app/joy-mondal.webp'],
+    images: ['https://iamjoymondal.me/joy-mondal.webp'],
   },
 };
 
@@ -77,10 +77,10 @@ const jsonLdData = {
   '@graph': [
     {
       '@type': 'Person',
-      '@id': 'https://iamjoymondal.netlify.app/#person',
+      '@id': 'https://iamjoymondal.me/#person',
       name: 'Joy Mondal',
-      url: 'https://iamjoymondal.netlify.app',
-      image: 'https://iamjoymondal.netlify.app/joy-mondal.webp',
+      url: 'https://iamjoymondal.me',
+      image: 'https://iamjoymondal.me/joy-mondal.webp',
       jobTitle: 'Web Architecture, SEO & AI Search Growth Consultant',
       description:
         'Joy Mondal is a digital growth consultant specializing in bespoke website architecture, SEO, AEO, GEO, high-ROI Google & Meta ads, and multi-platform reputation management for businesses worldwide.',
@@ -100,10 +100,10 @@ const jsonLdData = {
     },
     {
       '@type': 'ProfessionalService',
-      '@id': 'https://iamjoymondal.netlify.app/#service',
+      '@id': 'https://iamjoymondal.me/#service',
       name: 'Joy Mondal Digital Consulting',
-      url: 'https://iamjoymondal.netlify.app',
-      image: 'https://iamjoymondal.netlify.app/joy-mondal.webp',
+      url: 'https://iamjoymondal.me',
+      image: 'https://iamjoymondal.me/joy-mondal.webp',
       telephone: '+91-7980941101',
       priceRange: '$$$',
       areaServed: [
@@ -169,11 +169,11 @@ const jsonLdData = {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://iamjoymondal.netlify.app/#website',
-      url: 'https://iamjoymondal.netlify.app',
+      '@id': 'https://iamjoymondal.me/#website',
+      url: 'https://iamjoymondal.me',
       name: 'Joy Mondal Portfolio',
       publisher: {
-        '@id': 'https://iamjoymondal.netlify.app/#person',
+        '@id': 'https://iamjoymondal.me/#person',
       },
     },
   ],

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://iamjoymondal.netlify.app';
+  const baseUrl = 'https://iamjoymondal.me';
   const currentDate = new Date().toISOString();
 
   return [

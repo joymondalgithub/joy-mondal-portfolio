@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/'],
       },
     ],
-    sitemap: 'https://iamjoymondal.netlify.app/sitemap.xml',
+    sitemap: 'https://iamjoymondal.me/sitemap.xml',
   };
 }
