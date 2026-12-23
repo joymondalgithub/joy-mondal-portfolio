@@ -1,30 +1,32 @@
 import type { MetadataRoute } from 'next';
 
+const SITE_URL = 'https://iamjoymondal.me';
+
+/** Generates sitemap.xml with canonical https://iamjoymondal.me URLs. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://iamjoymondal.me';
   const currentDate = new Date().toISOString();
 
   return [
     {
-      url: baseUrl,
+      url: SITE_URL,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
-      url: `${baseUrl}/custom-websites`,
+      url: `${SITE_URL}/custom-websites`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/seo-results`,
+      url: `${SITE_URL}/seo-results`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/paid-ads`,
+      url: `${SITE_URL}/paid-ads`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.8,
