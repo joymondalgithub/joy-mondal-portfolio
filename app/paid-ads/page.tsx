@@ -112,14 +112,14 @@ export default function PaidAdsPage() {
         <div className="max-w-[1200px] mx-auto flex items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-3 text-[#221710] hover:text-[#9C7130] transition-colors group"
+            className="flex items-center gap-3 text-[#221710] hover:text-[#835D21] transition-colors group"
           >
             <div className="w-8 h-8 rounded-full border border-[#C99D55]/40 bg-[#E4DDD1] flex items-center justify-center group-hover:border-[#C99D55] transition-colors">
-              <ArrowLeft className="w-4 h-4 text-[#9C7130] transition-transform group-hover:-translate-x-0.5" />
+              <ArrowLeft className="w-4 h-4 text-[#835D21] transition-transform group-hover:-translate-x-0.5" />
             </div>
             <div className="flex flex-col">
               <JoySignature variant="gold" width={110} height={32} />
-              <span className="text-[10px] font-mono tracking-widest text-[#9C7130] uppercase">
+              <span className="text-[10px] font-mono tracking-widest text-[#835D21] uppercase">
                 Return to Portfolio
               </span>
             </div>
@@ -156,29 +156,29 @@ export default function PaidAdsPage() {
       <section className="pt-14 pb-12 sm:pt-18 sm:pb-16 border-b border-[#DCD3C5]">
         <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           {/* Breadcrumb Navigation */}
-          <nav className="flex items-center gap-2 text-xs font-mono text-[#8C7E72] mb-5">
-            <Link href="/" className="hover:text-[#9C7130] transition-colors">
+          <nav className="flex items-center gap-2 text-xs font-mono text-[#665B50] mb-5">
+            <Link href="/" className="hover:text-[#835D21] transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link href="/#work" className="hover:text-[#9C7130] transition-colors">
+            <Link href="/#work" className="hover:text-[#835D21] transition-colors">
               Selected Work
             </Link>
             <span>/</span>
-            <span className="text-[#9C7130] font-semibold">Google Ads &amp; Meta Ads</span>
+            <span className="text-[#835D21] font-semibold">Google Ads &amp; Meta Ads</span>
           </nav>
 
           {/* Editorial Eyebrow & Headline */}
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 mb-3.5">
               <span className="w-7 h-[1.5px] bg-[#C99D55]" />
-              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#9C7130]">
+              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#835D21]">
                 VERIFIED PAID ACQUISITION TELEMETRY
               </span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-bold text-[#221710] leading-[1.14] tracking-tight mb-4">
               High-ROI Google Ads &amp; Meta Ads{' '}
-              <em className="font-serif italic font-normal text-[#9C7130]">
+              <em className="font-serif italic font-normal text-[#835D21]">
                 Conversion Funnels.
               </em>
             </h1>
@@ -190,49 +190,49 @@ export default function PaidAdsPage() {
           {/* 4 Performance KPI Banners */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-10">
             <div className="bg-[#FFFFFF] border border-[#DCD3C5] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Total Purchases
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="3,965+" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Across verified accounts
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DCD3C5] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Cost Per Conv.
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 $0.97 – $1.01
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Sub-$2 acquisition cost
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DCD3C5] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Campaign Impressions
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="11.5M+" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Targeted commercial reach
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DCD3C5] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Paid Traffic Clicks
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="224K+" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 High-intent buyer traffic
               </div>
             </div>
@@ -247,11 +247,11 @@ export default function PaidAdsPage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-3 border-b border-[#DCD3C5]">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/40 flex items-center justify-center text-[#9C7130]">
+              <div className="w-8 h-8 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/40 flex items-center justify-center text-[#835D21]">
                 <Megaphone className="w-4 h-4" />
               </div>
               <div>
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#9C7130]">
+                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#835D21]">
                   Audited Revenue Dashboards
                 </span>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#221710]">
@@ -313,7 +313,7 @@ export default function PaidAdsPage() {
                 <div className="relative z-10">
                   {/* Top Tag Row */}
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="font-mono text-[10px] font-bold text-[#9C7130] bg-[#FAF7F0] border border-[#C99D55]/30 px-2.5 py-0.5 rounded truncate">
+                    <span className="font-mono text-[10px] font-bold text-[#835D21] bg-[#FAF7F0] border border-[#C99D55]/30 px-2.5 py-0.5 rounded truncate">
                       {study.tag}
                     </span>
                     <span className="text-[10px] uppercase font-bold text-[#6B5E54] shrink-0 tracking-wider">
@@ -322,12 +322,12 @@ export default function PaidAdsPage() {
                   </div>
 
                   {/* Card Headline */}
-                  <h3 className="text-base sm:text-lg font-bold text-[#221710] mb-1.5 leading-snug group-hover:text-[#9C7130] transition-colors">
+                  <h3 className="text-base sm:text-lg font-bold text-[#221710] mb-1.5 leading-snug group-hover:text-[#835D21] transition-colors">
                     {study.headline}
                   </h3>
 
                   {/* Stats Summary Line */}
-                  <p className="font-mono text-[11px] text-[#9C7130] mb-2.5 font-semibold">
+                  <p className="font-mono text-[11px] text-[#835D21] mb-2.5 font-semibold">
                     {study.stats}
                   </p>
 
@@ -376,7 +376,7 @@ export default function PaidAdsPage() {
                         key={idx}
                         className="bg-[#FAF7F0] border border-[#E3DCD0] rounded-lg px-2.5 py-1.5 flex flex-col"
                       >
-                        <span className="text-[9px] uppercase tracking-wider text-[#8C7E72] font-semibold">
+                        <span className="text-[9px] uppercase tracking-wider text-[#665B50] font-semibold">
                           {m.label}
                         </span>
                         <span className="text-xs font-bold text-[#221710] font-mono mt-0.5">
@@ -389,14 +389,14 @@ export default function PaidAdsPage() {
 
                 {/* Bottom Action */}
                 <div className="pt-4 mt-4 border-t border-[#E3DCD0] flex items-center justify-between">
-                  <span className="text-[11px] text-[#10B981] font-semibold flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse" />
+                  <span className="text-[11px] text-[#047857] font-semibold flex items-center gap-1.5">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#047857] animate-pulse" />
                     Verified Dashboard
                   </span>
                   <button
                     type="button"
                     onClick={() => handleOpenModal(study.id)}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-[#9C7130] hover:text-[#C99D55] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[#835D21] hover:text-[#C99D55] transition-colors cursor-pointer"
                   >
                     <span>Inspect</span>
                     <Maximize2 className="w-3.5 h-3.5" />

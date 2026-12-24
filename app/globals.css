@@ -20,6 +20,16 @@
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
   }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 2px solid #D4AF37;
+    outline-offset: 2px;
+  }
 }
 
 /* Standard Section Container: max-w-[1200px] mx-auto px-6 md:px-10 */

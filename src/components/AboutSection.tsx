@@ -122,10 +122,10 @@ export default function AboutSection() {
               <div className="p-4 sm:p-5 bg-[#FFFFFF] border-t border-[#E3DCD0] flex items-center justify-between gap-3">
                 <div className="min-w-0">
                   <p className="text-xs sm:text-sm font-bold text-[#1C1510] tracking-wide uppercase truncate">
-                    JOY MONDAL <span className="text-[#B88E28] mx-1">|</span> FOUNDER &amp; WEB ARCHITECT
+                    JOY MONDAL <span className="text-[#8A6512] mx-1">|</span> FOUNDER &amp; WEB ARCHITECT
                   </p>
                   <p className="text-xs text-[#574E46] font-medium flex items-center gap-1.5 mt-1">
-                    <MapPin className="w-3.5 h-3.5 text-[#B88E28] shrink-0" />
+                    <MapPin className="w-3.5 h-3.5 text-[#8A6512] shrink-0" />
                     <span className="truncate">Kolkata, India &bull; Globally Available</span>
                   </p>
                 </div>
@@ -137,7 +137,7 @@ export default function AboutSection() {
                     rel="noopener noreferrer"
                     aria-label="Joy Mondal on LinkedIn"
                     title="LinkedIn"
-                    className="w-8 h-8 rounded-lg bg-[#F7F3EB] border border-[#E3DCD0] hover:border-[#D4AF37] text-[#1C1510] hover:text-[#B88E28] flex items-center justify-center transition-colors"
+                    className="w-8 h-8 rounded-lg bg-[#F7F3EB] border border-[#E3DCD0] hover:border-[#D4AF37] text-[#1C1510] hover:text-[#8A6512] flex items-center justify-center transition-colors"
                   >
                     <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current" aria-hidden="true">
                       <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
@@ -149,7 +149,7 @@ export default function AboutSection() {
                     rel="noopener noreferrer"
                     aria-label="Joy Mondal on X"
                     title="X (Twitter)"
-                    className="w-8 h-8 rounded-lg bg-[#F7F3EB] border border-[#E3DCD0] hover:border-[#D4AF37] text-[#1C1510] hover:text-[#B88E28] flex items-center justify-center transition-colors"
+                    className="w-8 h-8 rounded-lg bg-[#F7F3EB] border border-[#E3DCD0] hover:border-[#D4AF37] text-[#1C1510] hover:text-[#8A6512] flex items-center justify-center transition-colors"
                   >
                     <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 fill-current" aria-hidden="true">
                       <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -168,14 +168,14 @@ export default function AboutSection() {
             transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-7 space-y-6"
           >
-            <div className="flex items-center gap-3 text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-[#B88E28]">
-              <span className="w-8 h-[1.5px] bg-[#B88E28]" />
+            <div className="flex items-center gap-3 text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-[#8A6512]">
+              <span className="w-8 h-[1.5px] bg-[#8A6512]" />
               <span>About Me &amp; What I Do</span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-[1.15] tracking-tight text-[#1C1510]">
               Websites, Search &amp; Growth Systems for the{" "}
-              <span className="italic font-serif text-[#B88E28]">
+              <span className="italic font-serif text-[#8A6512]">
                 modern business landscape.
               </span>
             </h2>
@@ -189,7 +189,7 @@ export default function AboutSection() {
             </p>
 
             <div className="pt-3 border-t border-[#E3DCD0] space-y-2.5">
-              <div className="text-3xl sm:text-4xl font-extrabold text-[#B88E28] tracking-tight">
+              <div className="text-3xl sm:text-4xl font-extrabold text-[#8A6512] tracking-tight">
                 Worldwide
               </div>
               <p className="text-sm sm:text-base text-[#4A4036] leading-relaxed">
@@ -247,7 +247,7 @@ export default function AboutSection() {
                 >
                   <GoldSpotlightOverlay />
                   <div className="relative z-10">
-                    <div className="w-10 h-10 rounded-lg bg-[#EFEAE0] border border-[#D4AF37]/30 flex items-center justify-center text-[#B88E28] mb-3.5">
+                    <div className="w-10 h-10 rounded-lg bg-[#EFEAE0] border border-[#D4AF37]/30 flex items-center justify-center text-[#8A6512] mb-3.5">
                       <IconComponent className="w-5 h-5" />
                     </div>
                     <h3 className="text-base font-bold text-[#1C1510] mb-1.5">
@@ -268,17 +268,17 @@ export default function AboutSection() {
           <RevealOnScroll className="space-y-2.5 max-w-4xl">
             <blockquote>
               <p className="text-lg sm:text-xl italic font-serif text-[#1C1510] leading-relaxed">
-                <span className="text-2xl sm:text-3xl font-serif text-[#B88E28] select-none mr-1 inline-block align-baseline font-normal">
+                <span className="text-2xl sm:text-3xl font-serif text-[#8A6512] select-none mr-1 inline-block align-baseline font-normal">
                   &ldquo;
                 </span>
                 Traffic and rankings only matter when they build trust and bring
                 paying customers. My job is to make your business look credible,
                 get discovered everywhere buyers look, and convert consistently.
-                <span className="text-2xl sm:text-3xl font-serif text-[#B88E28] select-none ml-1 inline-block align-baseline font-normal">
+                <span className="text-2xl sm:text-3xl font-serif text-[#8A6512] select-none ml-1 inline-block align-baseline font-normal">
                   &rdquo;
                 </span>
               </p>
-              <footer className="text-xs font-bold uppercase tracking-[0.18em] text-[#B88E28] mt-2">
+              <footer className="text-xs font-bold uppercase tracking-[0.18em] text-[#8A6512] mt-2">
                 Joy Mondal &bull; Working Philosophy
               </footer>
             </blockquote>
@@ -286,7 +286,7 @@ export default function AboutSection() {
 
           <div className="mt-6 pt-5 border-t border-[#E3DCD0]/70 flex flex-wrap items-center justify-between gap-4 text-sm text-[#574E46]">
             <div className="flex items-center gap-2">
-              <Languages className="w-4 h-4 text-[#B88E28] shrink-0" />
+              <Languages className="w-4 h-4 text-[#8A6512] shrink-0" />
               <span>
                 <strong className="text-[#1C1510] font-bold">
                   Languages:
@@ -298,7 +298,7 @@ export default function AboutSection() {
 
             <a
               href="#work"
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#B88E28] hover:text-[#9A741E] transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#8A6512] hover:text-[#9A741E] transition-colors"
             >
               <span>See Proof &amp; Work</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -323,10 +323,10 @@ export default function AboutSection() {
                 <GoldSpotlightOverlay />
                 <div className="relative z-10">
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#B88E28]">
+                    <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#8A6512]">
                       {principle.number}
                     </span>
-                    <Sparkles className="w-4 h-4 text-[#B88E28]" />
+                    <Sparkles className="w-4 h-4 text-[#8A6512]" />
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#1C1510] mb-2.5">
                     {principle.title}

@@ -199,7 +199,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
               Live Search &amp; AI Recordings
             </span>
           </div>
-          <span className="text-[10.5px] font-mono text-[#8C7E72] hidden sm:inline">
+          <span className="text-[10.5px] font-mono text-[#A69B90] hidden sm:inline">
             Muted by default · Click video to expand
           </span>
         </div>
@@ -253,7 +253,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
                       {!isSeo && !isAeo && <Zap className="w-2.5 h-2.5" />}
                       <span>{vid.pillar}</span>
                     </span>
-                    <span className="text-[9px] font-mono text-[#8C7E72] uppercase truncate max-w-[120px]">
+                    <span className="text-[9px] font-mono text-[#A69B90] uppercase truncate max-w-[120px]">
                       {vid.badge}
                     </span>
                   </div>
@@ -283,7 +283,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
 
                 {/* Card Action Bar */}
                 <div className="pt-2 border-t border-[#C99D55]/15 flex items-center justify-between">
-                  <span className="text-[9px] font-mono text-[#8C7E72]">
+                  <span className="text-[9px] font-mono text-[#A69B90]">
                     Unedited Telemetry
                   </span>
                   <button
@@ -312,7 +312,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
               Audited Search Console Telemetry
             </span>
           </div>
-          <span className="text-[10.5px] font-mono text-[#8C7E72] hidden sm:inline">
+          <span className="text-[10.5px] font-mono text-[#A69B90] hidden sm:inline">
             Click screenshot to expand full resolution
           </span>
         </div>
@@ -337,7 +337,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
                   <span className="inline-flex items-center text-[9.5px] sm:text-[10px] font-semibold px-2 py-0.5 rounded bg-[#1C130D] text-[#E5C585] border border-[#C99D55]/25">
                     {proof.badge}
                   </span>
-                  <span className="text-[9px] font-mono text-[#8C7E72] uppercase truncate max-w-[200px]">
+                  <span className="text-[9px] font-mono text-[#A69B90] uppercase truncate max-w-[200px]">
                     {proof.subtitle}
                   </span>
                 </div>
@@ -389,7 +389,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
                       key={m.label}
                       className="bg-[#221710] border border-[#C99D55]/15 rounded p-1 sm:p-1.5 text-center"
                     >
-                      <div className="text-[8px] sm:text-[8.5px] font-medium text-[#8C7E72] uppercase tracking-wider truncate">
+                      <div className="text-[8px] sm:text-[8.5px] font-medium text-[#A69B90] uppercase tracking-wider truncate">
                         {m.label}
                       </div>
                       <div className="text-xs sm:text-[12.5px] font-bold font-mono text-[#F6F2EA] mt-0.5 truncate">
@@ -412,7 +412,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
 
               {/* Action Bar */}
               <div className="pt-2 border-t border-[#C99D55]/15 flex items-center justify-between">
-                <span className="text-[9px] font-mono text-[#8C7E72]">
+                <span className="text-[9px] font-mono text-[#A69B90]">
                   Verified Telemetry
                 </span>
                 <button
@@ -482,7 +482,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
                     key={m.label}
                     className="bg-[#2B1E15] border border-[#C99D55]/20 rounded-xl p-2.5 text-center"
                   >
-                    <div className="text-[9.5px] text-[#8C7E72] uppercase font-medium">{m.label}</div>
+                    <div className="text-[9.5px] text-[#A69B90] uppercase font-medium">{m.label}</div>
                     <div className="text-base font-bold font-mono text-[#F6F2EA] mt-0.5">{m.val}</div>
                     {m.diff && <div className="text-[10px] font-mono text-[#10B981] font-semibold mt-0.5">{m.diff}</div>}
                   </div>
@@ -495,7 +495,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
             </div>
 
             {/* Modal Footer */}
-            <div className="px-5 py-3 border-t border-[#C99D55]/20 bg-[#2B1E15] flex items-center justify-between text-xs text-[#8C7E72]">
+            <div className="px-5 py-3 border-t border-[#C99D55]/20 bg-[#2B1E15] flex items-center justify-between text-xs text-[#A69B90]">
               <span>Press Escape or click outside to dismiss</span>
               <button
                 type="button"
@@ -562,7 +562,14 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
                     e.currentTarget.volume = 0;
                   }}
                   className="h-[75vh] w-auto max-w-full object-contain mx-auto rounded-lg block bg-white"
-                />
+                >
+                  <track
+                    kind="captions"
+                    src="/seo/telemetry-captions.vtt"
+                    srcLang="en"
+                    label="English captions"
+                  />
+                </video>
               </div>
 
               {/* Pills & Summary */}
@@ -582,7 +589,7 @@ const SeoProofShowcase = memo(function SeoProofShowcase({ showPageLink = false }
             </div>
 
             {/* Modal Footer */}
-            <div className="px-5 py-2.5 border-t border-[#C99D55]/20 bg-[#2B1E15] flex items-center justify-between text-xs text-[#8C7E72]">
+            <div className="px-5 py-2.5 border-t border-[#C99D55]/20 bg-[#2B1E15] flex items-center justify-between text-xs text-[#A69B90]">
               <span>Muted by default · Use video controls to unmute. Press Escape to close.</span>
               <button
                 type="button"

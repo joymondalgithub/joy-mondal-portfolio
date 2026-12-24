@@ -642,7 +642,7 @@ function QuoteModalContent({
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => logScopeEvent('Scope Direct WhatsApp')}
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-bold transition shadow-sm"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-[#052E16] text-xs font-bold transition shadow-sm"
                 >
                   <WhatsAppIcon className="w-4 h-4" />
                   <span>WhatsApp</span>
@@ -663,7 +663,7 @@ function QuoteModalContent({
                   href="https://www.facebook.com/share/1FCjoMoAzP/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1877F2] hover:bg-[#166fe5] text-white text-xs font-bold transition shadow-sm"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#1466D2] hover:bg-[#1259B8] text-white text-xs font-bold transition shadow-sm"
                 >
                   <Facebook className="w-4 h-4" />
                   <span>Facebook</span>
@@ -1067,7 +1067,7 @@ function QuoteModalContent({
                 href={fullWhatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-1 items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-md transition"
+                className="flex flex-1 items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] px-4 py-3 text-xs sm:text-sm font-bold text-[#052E16] shadow-md transition"
               >
                 <WhatsAppIcon className="h-4 w-4" /> Message on WhatsApp <ArrowUpRight className="h-4 w-4" />
               </a>
@@ -1083,7 +1083,7 @@ function QuoteModalContent({
                 href="https://www.facebook.com/share/1FCjoMoAzP/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex sm:flex-none items-center justify-center gap-2 rounded-full bg-[#1877F2] hover:bg-[#166fe5] px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-md transition"
+                className="flex sm:flex-none items-center justify-center gap-2 rounded-full bg-[#1466D2] hover:bg-[#1259B8] px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-md transition"
               >
                 <Facebook className="h-4 w-4" /> Facebook <ArrowUpRight className="h-4 w-4" />
               </a>

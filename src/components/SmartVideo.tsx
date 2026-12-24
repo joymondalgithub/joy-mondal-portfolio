@@ -165,7 +165,14 @@ const SmartVideo = memo(function SmartVideo({
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
         className={`w-full h-full object-contain block bg-white transition-opacity duration-300 ${videoClassName}`}
-      />
+      >
+        <track
+          kind="captions"
+          src="/seo/telemetry-captions.vtt"
+          srcLang="en"
+          label="English captions"
+        />
+      </video>
 
       {/* Top Expand Pill Button (Optional) */}
       {onExpand && (

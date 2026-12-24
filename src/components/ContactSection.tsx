@@ -264,7 +264,7 @@ export default function ContactSection({ onOpenQuote }: ContactSectionProps) {
             </nav>
 
             {/* Right: Copyright */}
-            <div className="text-xs text-[#8C7E72] text-center md:text-right">
+            <div className="text-xs text-[#A69B90] text-center md:text-right">
               &copy; 2026 Joy Mondal. All rights reserved.
             </div>
 

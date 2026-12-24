@@ -25,11 +25,15 @@ import {
   RevealOnScroll,
   useGoldSpotlight,
 } from '../src/components/MotionPrimitives';
-import ParticleMeshCanvas from '../src/components/ParticleMeshCanvas';
-import ScrollLightBeam from '../src/components/ScrollLightBeam';
 import TypewriterDeliver from '../src/components/TypewriterDeliver';
 import WhatsAppIcon from '../src/components/WhatsAppIcon';
 
+const ParticleMeshCanvas = dynamic(() => import('../src/components/ParticleMeshCanvas'), {
+  ssr: false,
+});
+const ScrollLightBeam = dynamic(() => import('../src/components/ScrollLightBeam'), {
+  ssr: false,
+});
 const ContactSection = dynamic(() => import('../src/components/ContactSection'));
 const FaqSection = dynamic(() => import('../src/components/FaqSection'));
 const AuditSection = dynamic(() =>
@@ -221,13 +225,8 @@ export default function HomePage() {
             
             {/* Left Column (lg:col-span-7 flex flex-col items-start text-left max-w-2xl) */}
             <div className="lg:col-span-7 flex flex-col items-start text-left max-w-2xl">
-              {/* Top Eyebrow Tagline & Outcome Headline */}
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                className="w-full"
-              >
+              {/* Top Eyebrow Tagline & Outcome Headline — immediate paint for LCP */}
+              <div className="w-full">
                 <div className="mb-2.5 flex items-center text-[11px] font-['Plus_Jakarta_Sans'] font-semibold tracking-[0.2em] uppercase text-[#C99D55]">
                   <span className="w-6 h-[1px] bg-[#C99D55]/60 inline-block mr-3" />
                   WEB ARCHITECTURE, SEO &amp; AI SEARCH GROWTH CONSULTANT
@@ -258,21 +257,16 @@ export default function HomePage() {
                     Business Growth.
                   </span>
                 </h1>
-              </motion.div>
+              </div>
 
               {/* Single-Line I Deliver Typewriter Row & Executive Bio Copy */}
-              <motion.div
-                initial={{ opacity: 0, y: 14 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-                className="w-full"
-              >
+              <div className="w-full">
                 <TypewriterDeliver />
 
-                <p className="mb-6 max-w-xl font-['Plus_Jakarta_Sans'] text-base sm:text-[17px] leading-[1.65] text-[#F6F2EA]/85">
+                <p className="mb-6 max-w-xl font-['Plus_Jakarta_Sans'] text-base sm:text-[17px] leading-[1.65] text-[#F6F2EA]/90">
                   I&apos;m Joy Mondal. I help ambitious businesses worldwide build high-converting websites, rank on Google Search and AI answers (AEO/GEO), scale with Paid Ads, and turn online visibility into qualified revenue.
                 </p>
-              </motion.div>
+              </div>
 
               {/* Primary CTA Row */}
               <motion.div
@@ -368,7 +362,7 @@ export default function HomePage() {
 
                 <div className="hidden sm:block w-px h-6 bg-[#C99D55]/20" />
 
-                <p className="text-[11.5px] sm:text-xs text-[#F6F2EA]/65 tracking-wide">
+                <p className="text-[11.5px] sm:text-xs text-[#D5CCC0] tracking-wide">
                   Free 15-min growth audit • Direct consultation
                 </p>
               </motion.div>
@@ -376,12 +370,7 @@ export default function HomePage() {
 
             {/* Right Column (lg:col-span-5 flex justify-center lg:justify-end) */}
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
-              <motion.div
-                initial={{ opacity: 0, scale: 0.97, y: 16 }}
-                animate={{ opacity: 1, scale: 1, y: 0 }}
-                transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-                className="relative w-full max-w-[360px] sm:max-w-[400px] lg:max-w-[420px]"
-              >
+              <div className="relative w-full max-w-[360px] sm:max-w-[400px] lg:max-w-[420px]">
                 
                 <HeroPortraitDepth>
                   {/* Symmetrical Rounded Portrait Frame */}
@@ -391,6 +380,7 @@ export default function HomePage() {
                       alt="Joy Mondal, Search Visibility & Web Design Specialist"
                       fill
                       priority
+                      fetchPriority="high"
                       unoptimized
                       sizes="(max-width: 768px) 100vw, 480px"
                       className="object-cover object-top"
@@ -470,7 +460,7 @@ export default function HomePage() {
                   </div>
                 </div>
 
-              </motion.div>
+              </div>
             </div>
 
           </div>
@@ -537,12 +527,12 @@ export default function HomePage() {
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-3xl mb-10"
           >
-            <span className="text-xs uppercase tracking-[0.2em] font-bold text-[#9C7130] block mb-2.5">
+            <span className="text-xs uppercase tracking-[0.2em] font-bold text-[#835D21] block mb-2.5">
               — CORE SERVICES &amp; GROWTH DISCIPLINES
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.14] tracking-tight text-[#221710] mb-3">
               Bespoke growth solutions,{' '}
-              <em className="font-serif italic font-normal text-[#9C7130]">
+              <em className="font-serif italic font-normal text-[#835D21]">
                 engineered to compound.
               </em>
             </h2>
@@ -570,17 +560,17 @@ export default function HomePage() {
                     <GoldSpotlightOverlay />
                   {/* Left Column: Number Badge + Icon + Service Eyebrow & Title */}
                   <div className="relative z-10 flex items-center gap-3 sm:gap-3.5 md:min-w-[270px] lg:min-w-[320px] md:shrink-0">
-                    <span className="font-mono text-xs font-bold text-[#9C7130] bg-[#FAF7F0] border border-[#C99D55]/30 px-2 py-0.5 rounded shrink-0">
+                    <span className="font-mono text-xs font-bold text-[#835D21] bg-[#FAF7F0] border border-[#C99D55]/30 px-2 py-0.5 rounded shrink-0">
                       {service.number}
                     </span>
-                    <div className="w-9 h-9 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/30 flex items-center justify-center text-[#9C7130] group-hover:border-[#C99D55] group-hover:scale-105 transition-all shadow-xs shrink-0">
+                    <div className="w-9 h-9 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/30 flex items-center justify-center text-[#835D21] group-hover:border-[#C99D55] group-hover:scale-105 transition-[transform,border-color] shadow-xs shrink-0">
                       <ServiceIcon className="w-4 h-4" />
                     </div>
                     <div className="flex flex-col text-left">
-                      <span className="text-[9.5px] uppercase tracking-wider font-bold text-[#9C7130] leading-none mb-1">
+                      <span className="text-[9.5px] uppercase tracking-wider font-bold text-[#835D21] leading-none mb-1">
                         {service.eyebrow}
                       </span>
-                      <h3 className="text-sm sm:text-base font-bold text-[#221710] group-hover:text-[#9C7130] transition-colors leading-snug">
+                      <h3 className="text-sm sm:text-base font-bold text-[#221710] group-hover:text-[#835D21] transition-colors leading-snug">
                         {service.title}
                       </h3>
                     </div>
@@ -597,7 +587,7 @@ export default function HomePage() {
                           key={idx}
                           className="inline-flex items-center gap-1 text-[10.5px] font-medium text-[#4A3E36] bg-[#FAF7F0] border border-[#E3DCD0] px-2 py-0.5 rounded-md"
                         >
-                          <span className="text-[#9C7130] text-[9px]">✦</span>
+                          <span className="text-[#835D21] text-[9px]">✦</span>
                           <span>{tag}</span>
                         </span>
                       ))}
@@ -606,7 +596,7 @@ export default function HomePage() {
 
                   {/* Right Column: Sleek Action Link/Button */}
                   <div className="flex items-center justify-between md:justify-end gap-3 shrink-0 pt-2 md:pt-0 border-t md:border-t-0 border-[#E3DCD0]/60">
-                    <span className="md:hidden text-[10.5px] font-mono font-semibold text-[#9C7130] bg-[#FAF7F0] border border-[#C99D55]/30 px-2 py-0.5 rounded">
+                    <span className="md:hidden text-[10.5px] font-mono font-semibold text-[#835D21] bg-[#FAF7F0] border border-[#C99D55]/30 px-2 py-0.5 rounded">
                       {service.highlight}
                     </span>
                     <button
@@ -824,7 +814,7 @@ export default function HomePage() {
         href="https://wa.me/917980941101?text=Hi%20Joy%2C%20I%27d%20like%20to%20discuss%20growth%20for%20my%20business."
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-[#052E16] shadow-xl transition-transform hover:scale-105"
         aria-label="Chat with Joy on WhatsApp"
       >
         <WhatsAppIcon className="h-7 w-7" />

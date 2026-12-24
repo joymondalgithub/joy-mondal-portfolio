@@ -214,8 +214,8 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
           transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl mb-10"
         >
-          <div className="flex items-center gap-2.5 text-[#9C7130] text-xs font-semibold tracking-[0.2em] uppercase">
-            <span className="w-6 h-[1px] bg-[#9C7130] inline-block mr-1" />
+          <div className="flex items-center gap-2.5 text-[#835D21] text-xs font-semibold tracking-[0.2em] uppercase">
+            <span className="w-6 h-[1px] bg-[#835D21] inline-block mr-1" />
             <span>LIVE AI GROWTH &amp; REPUTATION AUDIT</span>
             <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[9px] font-mono font-extrabold tracking-wider bg-[#C99D55] text-[#221710] shadow-xs leading-none">
               LIVE INSPECTION
@@ -224,7 +224,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
           <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-semibold leading-[1.15] tracking-tight text-[#221710] mt-4">
             Audit your website, AI search visibility{' '}
-            <em className="font-serif italic font-normal text-[#9C7130]">
+            <em className="font-serif italic font-normal text-[#835D21]">
               &amp; online reputation.
             </em>
           </h2>
@@ -262,7 +262,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   value={businessName}
                   onChange={(e) => setBusinessName(e.target.value)}
                   disabled={isLoading}
-                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#8C8278] focus:outline-none transition-colors disabled:opacity-60"
+                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#635950] focus:outline-none transition-colors disabled:opacity-60"
                 />
               </div>
 
@@ -279,7 +279,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   value={website}
                   onChange={(e) => setWebsite(e.target.value)}
                   disabled={isLoading}
-                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#8C8278] focus:outline-none transition-colors disabled:opacity-60"
+                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#635950] focus:outline-none transition-colors disabled:opacity-60"
                 />
               </div>
 
@@ -295,7 +295,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   value={industry}
                   onChange={(e) => setIndustry(e.target.value)}
                   disabled={isLoading}
-                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#8C8278] focus:outline-none transition-colors disabled:opacity-60"
+                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#635950] focus:outline-none transition-colors disabled:opacity-60"
                 />
               </div>
 
@@ -311,7 +311,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   value={cityCountry}
                   onChange={(e) => setCityCountry(e.target.value)}
                   disabled={isLoading}
-                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#8C8278] focus:outline-none transition-colors disabled:opacity-60"
+                  className="w-full bg-[#F8F5EE] border border-[#D8CFC0] focus:border-[#B88A44] rounded-xl px-4 py-3.5 text-sm text-[#221710] placeholder:text-[#635950] focus:outline-none transition-colors disabled:opacity-60"
                 />
               </div>
 
@@ -325,15 +325,15 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
             {/* CTA Button */}
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
-              <span className="text-xs text-[#7A7066] flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-[#9C7130]" />
+              <span className="text-xs text-[#5E544B] flex items-center gap-1.5">
+                <ShieldCheck className="w-4 h-4 text-[#835D21]" />
                 Live server-side HTML check • Instant diagnostic • Evaluated across 4 growth pillars
               </span>
 
               <button
                 type="submit"
                 disabled={isLoading}
-                className="btn-gold-sheen bg-[#B88A44] hover:bg-[#9C7130] text-[#221710] font-semibold px-8 py-4 rounded-full transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm disabled:opacity-75 disabled:cursor-not-allowed shrink-0"
+                className="btn-gold-sheen bg-[#B88A44] hover:bg-[#C99D55] text-[#221710] font-semibold px-8 py-4 rounded-full transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm disabled:opacity-75 disabled:cursor-not-allowed shrink-0"
               >
                 <span>{isLoading ? 'Inspecting Live Website...' : 'Run Live AI Growth & Reputation Audit →'}</span>
               </button>
@@ -350,9 +350,9 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   <div className="flex items-center gap-2.5">
                     <span className="relative flex h-3 w-3">
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D4AF37] opacity-75" />
-                      <span className="relative inline-flex rounded-full h-3 w-3 bg-[#9C7130]" />
+                      <span className="relative inline-flex rounded-full h-3 w-3 bg-[#835D21]" />
                     </span>
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#9C7130]">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#835D21]">
                       Live Diagnostic Telemetry Active
                     </span>
                   </div>
@@ -387,7 +387,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                             ? 'bg-[#EFEAE0] border-[#D4AF37]/45 text-[#221710]'
                             : isActive
                               ? 'bg-[#FFFFFF] border-[#D4AF37] text-[#221710] shadow-2xs'
-                              : 'bg-[#F8F5EE] border-[#E3DCD0] text-[#8C8278]'
+                              : 'bg-[#F8F5EE] border-[#E3DCD0] text-[#635950]'
                         }`}
                       >
                         <span
@@ -424,7 +424,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 bg-[#F8F5EE] border border-[#E3DCD0] rounded-xl p-5">
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-1">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#9C7130] bg-[#EDE5D6] px-2.5 py-0.5 rounded border border-[#D8CFC0]">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#835D21] bg-[#EDE5D6] px-2.5 py-0.5 rounded border border-[#D8CFC0]">
                       LIVE DIAGNOSTIC REPORT
                     </span>
                     {auditResult.isEliteBenchmark && (
@@ -433,7 +433,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                         {auditResult.benchmarkBadge || 'Elite Growth Benchmark'}
                       </span>
                     )}
-                    <span className="text-xs text-[#7A7066]">
+                    <span className="text-xs text-[#5E544B]">
                       {auditResult.location} • {auditResult.industry}
                     </span>
                   </div>
@@ -449,7 +449,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     href={auditResult.websiteUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs text-[#9C7130] hover:underline font-mono break-all inline-flex items-center gap-1 mt-0.5"
+                    className="text-xs text-[#835D21] hover:underline font-mono break-all inline-flex items-center gap-1 mt-0.5"
                   >
                     <span>{auditResult.websiteUrl}</span>
                     <ExternalLink className="w-3 h-3" />
@@ -458,14 +458,14 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                 <div className="flex items-center gap-4 border-t md:border-t-0 md:border-l border-[#E3DCD0] pt-3 md:pt-0 md:pl-6 shrink-0">
                   <div className="text-right">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#7A7066] block">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#5E544B] block">
                       Overall Readiness
                     </span>
                     <span className="text-2xl font-bold text-[#221710] font-mono">
-                      {auditResult.overallScore}<span className="text-sm text-[#7A7066]">/100</span>
+                      {auditResult.overallScore}<span className="text-sm text-[#5E544B]">/100</span>
                     </span>
                   </div>
-                  <div className="w-12 h-12 rounded-full bg-[#B88A44]/15 border border-[#B88A44]/30 flex items-center justify-center text-[#9C7130]">
+                  <div className="w-12 h-12 rounded-full bg-[#B88A44]/15 border border-[#B88A44]/30 flex items-center justify-center text-[#835D21]">
                     <Sparkles className="w-6 h-6" />
                   </div>
                 </div>
@@ -495,12 +495,12 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                           ? 'Detected Live Page Signals & Architecture'
                           : 'Live Connection Notice'}
                       </h4>
-                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#EFEAE0] text-[#7A7066] border border-[#DCD3C4]">
+                      <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#EFEAE0] text-[#5E544B] border border-[#DCD3C4]">
                         {auditResult.liveSignals.https ? 'HTTPS Secure' : 'HTTP'}
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-3 text-xs text-[#7A7066] font-mono">
+                    <div className="flex items-center gap-3 text-xs text-[#5E544B] font-mono">
                       {typeof auditResult.liveSignals.responseTimeMs === 'number' && (
                         <span>Latency: {auditResult.liveSignals.responseTimeMs}ms</span>
                       )}
@@ -694,10 +694,10 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                 <div className="bg-[#F8F5EE] border border-[#E3DCD0] rounded-xl p-5 shadow-2xs flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#9C7130]">
+                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#835D21]">
                         <Globe className="w-4 h-4" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#9C7130] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#835D21] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
                         {auditResult.pillars.speedUx.badge}
                       </span>
                     </div>
@@ -705,14 +705,14 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     <h4 className="text-sm font-bold text-[#221710] mb-1">
                       {auditResult.pillars.speedUx.title || 'Website Design & Development'}
                     </h4>
-                    <p className="text-[11px] text-[#7A7066] mb-3">
+                    <p className="text-[11px] text-[#5E544B] mb-3">
                       Bespoke Architecture, Mobile UX &amp; Speed
                     </p>
 
                     <div className="mb-3">
                       <div className="flex items-center justify-between text-xs font-bold text-[#221710] mb-1.5 font-mono">
                         <span>Readiness Score</span>
-                        <span className="text-[#9C7130]">{auditResult.pillars.speedUx.score}/100</span>
+                        <span className="text-[#835D21]">{auditResult.pillars.speedUx.score}/100</span>
                       </div>
                       <div className="w-full bg-[#E5DDCF] h-1.5 rounded-full overflow-hidden">
                         <div
@@ -729,7 +729,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                   <div className="pt-3 border-t border-[#E8E1D5] space-y-1">
                     {auditResult.pillars.speedUx.metrics?.map((metric, i) => (
-                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#7A7066]">
+                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#5E544B]">
                         <CheckCircle2 className="w-3 h-3 text-[#059669] shrink-0 mt-0.5" />
                         <span>{metric}</span>
                       </div>
@@ -741,10 +741,10 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                 <div className="bg-[#F8F5EE] border border-[#E3DCD0] rounded-xl p-5 shadow-2xs flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#9C7130]">
+                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#835D21]">
                         <Search className="w-4 h-4" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#9C7130] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#835D21] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
                         {auditResult.pillars.seoAeoGeo.badge}
                       </span>
                     </div>
@@ -752,14 +752,14 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     <h4 className="text-sm font-bold text-[#221710] mb-1">
                       {auditResult.pillars.seoAeoGeo.title || 'SEO, AEO & GEO Visibility'}
                     </h4>
-                    <p className="text-[11px] text-[#7A7066] mb-3">
+                    <p className="text-[11px] text-[#5E544B] mb-3">
                       Google, AI Overviews, ChatGPT &amp; Perplexity
                     </p>
 
                     <div className="mb-3">
                       <div className="flex items-center justify-between text-xs font-bold text-[#221710] mb-1.5 font-mono">
                         <span>Readiness Score</span>
-                        <span className="text-[#9C7130]">{auditResult.pillars.seoAeoGeo.score}/100</span>
+                        <span className="text-[#835D21]">{auditResult.pillars.seoAeoGeo.score}/100</span>
                       </div>
                       <div className="w-full bg-[#E5DDCF] h-1.5 rounded-full overflow-hidden">
                         <div
@@ -776,7 +776,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                   <div className="pt-3 border-t border-[#E8E1D5] space-y-1">
                     {auditResult.pillars.seoAeoGeo.metrics?.map((metric, i) => (
-                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#7A7066]">
+                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#5E544B]">
                         <CheckCircle2 className="w-3 h-3 text-[#059669] shrink-0 mt-0.5" />
                         <span>{metric}</span>
                       </div>
@@ -788,10 +788,10 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                 <div className="bg-[#F8F5EE] border border-[#E3DCD0] rounded-xl p-5 shadow-2xs flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#9C7130]">
+                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#835D21]">
                         <Megaphone className="w-4 h-4" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#9C7130] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#835D21] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
                         {auditResult.pillars.paidAds.badge}
                       </span>
                     </div>
@@ -799,14 +799,14 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     <h4 className="text-sm font-bold text-[#221710] mb-1">
                       {auditResult.pillars.paidAds.title || 'Google Ads & Facebook Ads'}
                     </h4>
-                    <p className="text-[11px] text-[#7A7066] mb-3">
+                    <p className="text-[11px] text-[#5E544B] mb-3">
                       Google &amp; Meta Ads Conversion Tracking
                     </p>
 
                     <div className="mb-3">
                       <div className="flex items-center justify-between text-xs font-bold text-[#221710] mb-1.5 font-mono">
                         <span>Readiness Score</span>
-                        <span className="text-[#9C7130]">{auditResult.pillars.paidAds.score}/100</span>
+                        <span className="text-[#835D21]">{auditResult.pillars.paidAds.score}/100</span>
                       </div>
                       <div className="w-full bg-[#E5DDCF] h-1.5 rounded-full overflow-hidden">
                         <div
@@ -823,7 +823,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                   <div className="pt-3 border-t border-[#E8E1D5] space-y-1">
                     {auditResult.pillars.paidAds.metrics?.map((metric, i) => (
-                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#7A7066]">
+                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#5E544B]">
                         <CheckCircle2 className="w-3 h-3 text-[#059669] shrink-0 mt-0.5" />
                         <span>{metric}</span>
                       </div>
@@ -835,10 +835,10 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                 <div className="bg-[#F8F5EE] border border-[#E3DCD0] rounded-xl p-5 shadow-2xs flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3">
-                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#9C7130]">
+                      <div className="w-9 h-9 rounded-lg bg-[#EFEAE0] border border-[#DCD3C4] flex items-center justify-center text-[#835D21]">
                         <ShieldCheck className="w-4 h-4" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#9C7130] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#835D21] bg-[#EFEAE0] border border-[#DCD3C4] px-2 py-0.5 rounded">
                         {auditResult.pillars.reputation.badge}
                       </span>
                     </div>
@@ -846,14 +846,14 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     <h4 className="text-sm font-bold text-[#221710] mb-1">
                       {auditResult.pillars.reputation.title || 'Review Management & Google Review Removal'}
                     </h4>
-                    <p className="text-[11px] text-[#7A7066] mb-3">
+                    <p className="text-[11px] text-[#5E544B] mb-3">
                       Google, Trustpilot, Facebook &amp; Removal Dossiers
                     </p>
 
                     <div className="mb-3">
                       <div className="flex items-center justify-between text-xs font-bold text-[#221710] mb-1.5 font-mono">
                         <span>Readiness Score</span>
-                        <span className="text-[#9C7130]">{auditResult.pillars.reputation.score}/100</span>
+                        <span className="text-[#835D21]">{auditResult.pillars.reputation.score}/100</span>
                       </div>
                       <div className="w-full bg-[#E5DDCF] h-1.5 rounded-full overflow-hidden">
                         <div
@@ -870,7 +870,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                   <div className="pt-3 border-t border-[#E8E1D5] space-y-1">
                     {auditResult.pillars.reputation.metrics?.map((metric, i) => (
-                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#7A7066]">
+                      <div key={i} className="flex items-start gap-1.5 text-[11px] text-[#5E544B]">
                         <CheckCircle2 className="w-3 h-3 text-[#059669] shrink-0 mt-0.5" />
                         <span>{metric}</span>
                       </div>
@@ -893,7 +893,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                         : `Itemized Technical Gaps & Actionable Fixes for ${auditResult.businessName}`}
                     </h4>
                   </div>
-                  <span className="text-xs text-[#7A7066]">
+                  <span className="text-xs text-[#5E544B]">
                     Tailored to {auditResult.industry} in {auditResult.location}
                   </span>
                 </div>
@@ -906,7 +906,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-2">
-                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#9C7130] bg-[#E5DDCF] px-2 py-0.5 rounded">
+                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#835D21] bg-[#E5DDCF] px-2 py-0.5 rounded">
                             {fix.category}
                           </span>
                           <span
@@ -938,7 +938,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
 
                         {/* Actionable Fix */}
                         <div className="pt-2 border-t border-[#DCD3C4]/60">
-                          <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#9C7130] block mb-0.5">
+                          <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#835D21] block mb-0.5">
                             Actionable Solution:
                           </span>
                           <p className="text-xs leading-relaxed text-[#221710] font-medium">
@@ -954,8 +954,8 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
               {/* =====================================================================
                   EXECUTIVE TRANSPARENCY NOTE
                   ===================================================================== */}
-              <div className="mt-6 p-4 rounded-xl bg-[#FAF7F0] border border-[#E3DCD0] text-xs text-[#7A7066] leading-relaxed flex items-start gap-3">
-                <ShieldCheck className="w-4 h-4 text-[#9C7130] shrink-0 mt-0.5" />
+              <div className="mt-6 p-4 rounded-xl bg-[#FAF7F0] border border-[#E3DCD0] text-xs text-[#5E544B] leading-relaxed flex items-start gap-3">
+                <ShieldCheck className="w-4 h-4 text-[#835D21] shrink-0 mt-0.5" />
                 <p>
                   <strong>Executive Scope Note:</strong>{' '}
                   {auditResult.executiveNote ||
@@ -971,7 +971,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                   <h4 className="text-base font-bold text-[#221710]">
                     Ready to implement these growth recommendations?
                   </h4>
-                  <p className="text-xs text-[#7A7066] mt-0.5 max-w-xl">
+                  <p className="text-xs text-[#5E544B] mt-0.5 max-w-xl">
                     Request a bespoke implementation scope directly from Joy Mondal, or connect instantly via WhatsApp or Email with this live diagnostic context pre-filled.
                   </p>
                 </div>
@@ -981,7 +981,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     href={whatsappAuditUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold px-5 py-3 rounded-full transition-all inline-flex items-center gap-2 text-xs shadow-sm cursor-pointer"
+                    className="bg-[#25D366] hover:bg-[#20bd5a] text-[#052E16] font-bold px-5 py-3 rounded-full transition-all inline-flex items-center gap-2 text-xs shadow-sm cursor-pointer"
                   >
                     <WhatsAppIcon className="w-3.5 h-3.5 fill-current" />
                     <span>WhatsApp Proposal</span>
@@ -991,7 +991,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     href={emailAuditUrl}
                     className="bg-[#FAF7F0] hover:bg-[#FFFFFF] border border-[#D8CFC0] text-[#221710] font-semibold px-5 py-3 rounded-full transition-all inline-flex items-center gap-2 text-xs shadow-sm cursor-pointer"
                   >
-                    <Mail className="w-3.5 h-3.5 text-[#9C7130]" />
+                    <Mail className="w-3.5 h-3.5 text-[#835D21]" />
                     <span>Email Joy</span>
                   </a>
 
@@ -1003,7 +1003,7 @@ export function AuditSection({ onGetFixPlan }: AuditSectionProps) {
                     {copiedBrief ? (
                       <Check className="w-3.5 h-3.5 text-emerald-700" />
                     ) : (
-                      <Copy className="w-3.5 h-3.5 text-[#9C7130]" />
+                      <Copy className="w-3.5 h-3.5 text-[#835D21]" />
                     )}
                     <span>{copiedBrief ? 'Brief Copied!' : 'Copy Brief'}</span>
                   </button>

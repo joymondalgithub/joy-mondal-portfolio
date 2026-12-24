@@ -34,14 +34,14 @@ export default function CustomWebsitesPage() {
         <div className="max-w-[1200px] mx-auto flex items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-3 text-[#221710] hover:text-[#9C7130] transition-colors group"
+            className="flex items-center gap-3 text-[#221710] hover:text-[#835D21] transition-colors group"
           >
             <div className="w-8 h-8 rounded-full border border-[#C99D55]/40 bg-[#EDE7DD] flex items-center justify-center group-hover:border-[#C99D55] transition-colors">
-              <ArrowLeft className="w-4 h-4 text-[#9C7130] transition-transform group-hover:-translate-x-0.5" />
+              <ArrowLeft className="w-4 h-4 text-[#835D21] transition-transform group-hover:-translate-x-0.5" />
             </div>
             <div className="flex flex-col">
               <JoySignature variant="gold" width={110} height={32} />
-              <span className="text-[10px] font-mono tracking-widest text-[#9C7130] uppercase">
+              <span className="text-[10px] font-mono tracking-widest text-[#835D21] uppercase">
                 Return to Portfolio
               </span>
             </div>
@@ -78,29 +78,29 @@ export default function CustomWebsitesPage() {
       <section className="pt-14 pb-12 sm:pt-18 sm:pb-16 border-b border-[#E3DCD0]">
         <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           {/* Breadcrumb Navigation */}
-          <nav className="flex items-center gap-2 text-xs font-mono text-[#8C7E72] mb-5">
-            <Link href="/" className="hover:text-[#9C7130] transition-colors">
+          <nav className="flex items-center gap-2 text-xs font-mono text-[#665B50] mb-5">
+            <Link href="/" className="hover:text-[#835D21] transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link href="/#work" className="hover:text-[#9C7130] transition-colors">
+            <Link href="/#work" className="hover:text-[#835D21] transition-colors">
               Selected Work
             </Link>
             <span>/</span>
-            <span className="text-[#9C7130] font-semibold">Custom Websites</span>
+            <span className="text-[#835D21] font-semibold">Custom Websites</span>
           </nav>
 
           {/* Editorial Eyebrow & Headline */}
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 mb-3.5">
               <span className="w-7 h-[1.5px] bg-[#C99D55]" />
-              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#9C7130]">
+              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#835D21]">
                 CUSTOM WEB ARCHITECTURE &amp; SPEED
               </span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-bold text-[#221710] leading-[1.14] tracking-tight mb-4">
               Bespoke Websites Engineered for{' '}
-              <em className="font-serif italic font-normal text-[#9C7130]">
+              <em className="font-serif italic font-normal text-[#835D21]">
                 Sub-Second Speed &amp; Revenue.
               </em>
             </h1>
@@ -112,49 +112,49 @@ export default function CustomWebsitesPage() {
           {/* 4 Architecture Highlights Bar */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-10">
             <div className="bg-[#FFFFFF] border border-[#E3DCD0] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Edge Speed &amp; LCP
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 &lt; 0.8s
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Sub-second edge delivery
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#E3DCD0] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Conversion Funnel
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 100%
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Mobile-first call &amp; quote
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#E3DCD0] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Semantic Schema
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 Structured
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Rich snippets &amp; entity graph
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#E3DCD0] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Codebase Standard
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 Zero Bloat
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 Clean modern stack
               </div>
             </div>
@@ -169,11 +169,11 @@ export default function CustomWebsitesPage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           <div className="flex items-center justify-between mb-8 pb-3 border-b border-[#E3DCD0]">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/40 flex items-center justify-center text-[#9C7130]">
+              <div className="w-8 h-8 rounded-lg bg-[#FAF7F0] border border-[#C99D55]/40 flex items-center justify-center text-[#835D21]">
                 <Globe className="w-4 h-4" />
               </div>
               <div>
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#9C7130]">
+                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#835D21]">
                   Production Deployments
                 </span>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#221710]">
@@ -181,7 +181,7 @@ export default function CustomWebsitesPage() {
                 </h2>
               </div>
             </div>
-            <span className="text-xs font-mono text-[#8C7E72] hidden sm:inline">
+            <span className="text-xs font-mono text-[#665B50] hidden sm:inline">
               Strictly Web Architecture Only
             </span>
           </div>
@@ -213,15 +213,9 @@ export default function CustomWebsitesPage() {
                         <span className="truncate rounded border border-[#C99D55]/30 bg-[#FFFFFF] px-2 py-0.5 font-mono text-[10px] text-[#221710] font-medium">
                           {project.domain}
                         </span>
-                        <a
-                          href={project.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-[#8C7E72] hover:text-[#9C7130] transition-colors p-0.5"
-                          title="Open website in new tab"
-                        >
+                        <span className="text-[#665B50] p-0.5" aria-hidden="true">
                           <ExternalLink className="h-3 w-3" />
-                        </a>
+                        </span>
                       </div>
 
                       {/* Screenshot Container */}
@@ -243,13 +237,14 @@ export default function CustomWebsitesPage() {
                         />
                       </div>
 
-                      {/* Hover Overlay Pill */}
+                      {/* Visual Hover Overlay Pill */}
                       <a
                         href={project.url}
                         target="_blank"
                         rel="noopener noreferrer"
+                        tabIndex={-1}
+                        aria-hidden="true"
                         className="absolute inset-0 z-30 flex items-center justify-center bg-[#221710]/30 opacity-0 group-hover:opacity-100 transition-opacity duration-200"
-                        aria-label={`Open live site for ${project.title}`}
                       >
                         <span className="bg-[#C99D55] text-[#221710] font-bold text-xs px-4 py-2 rounded-full shadow-lg flex items-center gap-1.5 transform group-hover:scale-100 scale-95 transition-transform duration-200">
                           Open Live Website ↗
@@ -258,12 +253,12 @@ export default function CustomWebsitesPage() {
                     </div>
 
                     {/* Eyebrow */}
-                    <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#9C7130] block mb-1.5">
+                    <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#835D21] block mb-1.5">
                       {project.eyebrow}
                     </span>
 
                     {/* Project Title */}
-                    <h3 className="text-xl sm:text-2xl font-bold text-[#221710] mb-2 group-hover:text-[#9C7130] transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-bold text-[#221710] mb-2 group-hover:text-[#835D21] transition-colors">
                       {project.title}
                     </h3>
 
@@ -287,14 +282,15 @@ export default function CustomWebsitesPage() {
 
                   {/* Footer Bar */}
                   <div className="pt-4 mt-5 border-t border-[#E3DCD0] flex items-center justify-between">
-                    <span className="font-mono text-xs text-[#8C7E72] truncate max-w-[180px] sm:max-w-xs">
+                    <span className="font-mono text-xs text-[#665B50] truncate max-w-[180px] sm:max-w-xs">
                       {project.domain}
                     </span>
                     <a
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[#9C7130] hover:text-[#C99D55] font-semibold text-xs transition-colors inline-flex items-center gap-1"
+                      aria-label={`Visit live website: ${project.title}`}
+                      className="text-[#835D21] hover:text-[#C99D55] font-semibold text-xs transition-colors inline-flex items-center gap-1"
                     >
                       <span>Visit Live Site</span>
                       <ArrowUpRight className="h-3.5 w-3.5" />

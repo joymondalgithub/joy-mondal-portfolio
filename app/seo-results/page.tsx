@@ -33,14 +33,14 @@ export default function SeoResultsPage() {
         <div className="max-w-[1200px] mx-auto flex items-center justify-between">
           <Link
             href="/"
-            className="flex items-center gap-3 text-[#221710] hover:text-[#9C7130] transition-colors group"
+            className="flex items-center gap-3 text-[#221710] hover:text-[#835D21] transition-colors group"
           >
             <div className="w-8 h-8 rounded-full border border-[#C99D55]/40 bg-[#E8E1D5] flex items-center justify-center group-hover:border-[#C99D55] transition-colors">
-              <ArrowLeft className="w-4 h-4 text-[#9C7130] transition-transform group-hover:-translate-x-0.5" />
+              <ArrowLeft className="w-4 h-4 text-[#835D21] transition-transform group-hover:-translate-x-0.5" />
             </div>
             <div className="flex flex-col">
               <JoySignature variant="gold" width={110} height={32} />
-              <span className="text-[10px] font-mono tracking-widest text-[#9C7130] uppercase">
+              <span className="text-[10px] font-mono tracking-widest text-[#835D21] uppercase">
                 Return to Portfolio
               </span>
             </div>
@@ -77,29 +77,29 @@ export default function SeoResultsPage() {
       <section className="pt-14 pb-12 sm:pt-18 sm:pb-16 border-b border-[#DFD7C9]">
         <div className="max-w-[1200px] mx-auto px-6 md:px-10">
           {/* Breadcrumb Navigation */}
-          <nav className="flex items-center gap-2 text-xs font-mono text-[#8C7E72] mb-5">
-            <Link href="/" className="hover:text-[#9C7130] transition-colors">
+          <nav className="flex items-center gap-2 text-xs font-mono text-[#665B50] mb-5">
+            <Link href="/" className="hover:text-[#835D21] transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link href="/#work" className="hover:text-[#9C7130] transition-colors">
+            <Link href="/#work" className="hover:text-[#835D21] transition-colors">
               Selected Work
             </Link>
             <span>/</span>
-            <span className="text-[#9C7130] font-semibold">SEO, AEO &amp; GEO Proof</span>
+            <span className="text-[#835D21] font-semibold">SEO, AEO &amp; GEO Proof</span>
           </nav>
 
           {/* Editorial Eyebrow & Headline */}
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 mb-3.5">
               <span className="w-7 h-[1.5px] bg-[#C99D55]" />
-              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#9C7130]">
+              <span className="text-xs uppercase tracking-[0.22em] font-bold text-[#835D21]">
                 VERIFIED SEARCH &amp; AI TELEMETRY
               </span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-[46px] font-bold text-[#221710] leading-[1.14] tracking-tight mb-4">
               SEO, AEO &amp; GEO{' '}
-              <em className="font-serif italic font-normal text-[#9C7130]">
+              <em className="font-serif italic font-normal text-[#835D21]">
                 Proof &amp; Rankings.
               </em>
             </h1>
@@ -111,49 +111,49 @@ export default function SeoResultsPage() {
           {/* 4 High-Impact KPI Banners */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-10">
             <div className="bg-[#FFFFFF] border border-[#DFD7C9] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 90-Day Impressions
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="1.26M+" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 +413K vs Prior Cycle
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DFD7C9] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Verified Clicks
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="87.6K+" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 +55.8% YoY Acceleration
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DFD7C9] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Peak SERP CTR
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="28.8%" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 4.2x Industry Standard
               </div>
             </div>
 
             <div className="bg-[#FFFFFF] border border-[#DFD7C9] rounded-xl p-4 shadow-xs">
-              <div className="text-[10px] font-mono uppercase tracking-wider text-[#9C7130] font-bold mb-1">
+              <div className="text-[10px] font-mono uppercase tracking-wider text-[#835D21] font-bold mb-1">
                 Average Position
               </div>
               <div className="text-2xl sm:text-3xl font-mono font-bold text-[#221710]">
                 <AnimatedMetricValue value="5.8" />
               </div>
-              <div className="text-[11px] font-mono text-[#10B981] font-semibold mt-0.5">
+              <div className="text-[11px] font-mono text-[#047857] font-semibold mt-0.5">
                 First Page Core Terms
               </div>
             </div>

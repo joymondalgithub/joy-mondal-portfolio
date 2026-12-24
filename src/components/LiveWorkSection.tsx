@@ -366,15 +366,9 @@ export default function LiveWorkSection({ onOpenQuote }: LiveWorkSectionProps) {
                           <span className="truncate rounded border border-[#C99D55]/25 bg-[#261D17] px-1.5 py-0.2 font-mono text-[8.5px] text-[#E5C585] max-w-[120px]">
                             {project.domain}
                           </span>
-                          <a
-                            href={project.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-[#B8AFA6] hover:text-[#E5C585] transition-colors p-0.5"
-                            title="Open website in new tab"
-                          >
+                          <span className="text-[#B8AFA6] p-0.5" aria-hidden="true">
                             <ExternalLink className="h-2.5 w-2.5" />
-                          </a>
+                          </span>
                         </div>
 
                         {/* Screenshot Container */}
@@ -386,13 +380,14 @@ export default function LiveWorkSection({ onOpenQuote }: LiveWorkSectionProps) {
                           />
                         </div>
 
-                        {/* Hover Overlay Pill */}
+                        {/* Visual Hover Overlay Pill (non-duplicate keyboard navigation via Visit Site below) */}
                         <a
                           href={project.url}
                           target="_blank"
                           rel="noopener noreferrer"
+                          tabIndex={-1}
+                          aria-hidden="true"
                           className="absolute inset-0 z-30 flex items-center justify-center bg-black/30 opacity-0 group-hover/preview:opacity-100 transition-opacity duration-200"
-                          aria-label={`Open live site for ${project.title}`}
                         >
                           <span className="bg-[#C99D55] text-[#221710] font-bold text-[11px] px-3 py-1 rounded-full shadow-lg flex items-center gap-1 transform group-hover/preview:scale-100 scale-95 transition-transform duration-200">
                             Visit Site ↗
@@ -435,7 +430,7 @@ export default function LiveWorkSection({ onOpenQuote }: LiveWorkSectionProps) {
                           <span className="w-1.5 h-1.5 rounded-full bg-[#25D366] animate-pulse" />
                           Live
                         </span>
-                        <span className="font-mono text-[9px] text-[#8C7E72] truncate max-w-[110px] sm:max-w-[130px]">
+                        <span className="font-mono text-[9px] text-[#A69B90] truncate max-w-[110px] sm:max-w-[130px]">
                           {project.domain}
                         </span>
                       </div>
@@ -443,6 +438,7 @@ export default function LiveWorkSection({ onOpenQuote }: LiveWorkSectionProps) {
                         href={project.url}
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`Visit live website: ${project.title}`}
                         className="text-[#C99D55] hover:text-[#E5C585] font-semibold text-[11px] sm:text-[11.5px] transition-colors inline-flex items-center gap-0.5 group/link shrink-0 ml-auto"
                       >
                         <span>Visit Site</span>
